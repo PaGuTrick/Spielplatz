@@ -1,0 +1,27 @@
+{
+  "name": "distributed-event-system",
+  "version": "1.0.0",
+  "description": "Distributed Event System — Kappa Architecture",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "dev":   "tsx src/main.ts",
+    "test":  "vitest run"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "fastify": "^4.26.2",
+    "@fastify/cors": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/node": "^20.11.5",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.2"
+  },
+  "vitest": {
+    "environment": "node"
+  }
+}
